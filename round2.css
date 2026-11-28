@@ -19,7 +19,7 @@
 .comparison-panel.phone .comparison-pair img{max-height:460px;width:auto;max-width:100%;margin:auto}.comparison-panel.depth .comparison-pair img{height:245px;object-fit:contain}.compare-page{max-width:1120px;margin:30px auto;padding:0 25px}.compare-page .comparison-panel{margin:30px 0 70px}.compare-page h1{font:44px/1.1 Georgia,serif}.compare-page h2{font:26px Georgia,serif;margin-bottom:15px}
 @media(min-width:701px) and (max-width:1320px){.r2 .card-image{height:200px}.r2 .card-copy{gap:10px}.r2 .card-copy h2{font-size:16px}.enhanced .r2 .catalog-card[data-passed=true]{top:calc(50% + 165px)}}
 @media(max-width:700px){
- .r2 .masthead{height:59px;padding:16px 19px}.r2 .wordmark{font-size:11px}.r2 .wordmark span{display:none}.r2 .private-mark{font-size:8px;padding:5px 8px}
+ .r2 .masthead{height:59px;padding:16px 19px}.r2 .wordmark{font-size:11px}.r2 .wordmark span{display:none}.r2 
  .r2 .left-rail h1{font-size:21px;line-height:1.17;margin:10px 20px 12px;max-width:350px;order:0}
  .r2 .catalog{order:1}.r2 .stack{height:366px;perspective:none;touch-action:auto;overflow:visible}
  .r2 .card-index{order:3;margin:15px 20px 0;width:calc(100% - 40px);padding-bottom:4px;align-items:stretch}.r2 .card-index button{min-height:44px;padding:13px 10px;font-size:10px;gap:7px}.r2 .card-index button>span{font-size:10px}.r2 .card-index button[aria-current=true]{padding-bottom:12px}
