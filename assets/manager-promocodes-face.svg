@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 260" role="img" aria-labelledby="title desc">
+<title id="title">ENROLLMENTS: Turn offers into opportunity.</title>
+<desc id="desc">Promo handoff · historical delivery. Strategic contribution; no business lift claimed.</desc>
+<rect width="650" height="260" fill="#f7f0de"/>
+<style>text{font-family:Arial,sans-serif;fill:#1f2a2a}.headline{font-family:Georgia,serif;font-size:44px;letter-spacing:-1.1px}.goal{font-size:17px;letter-spacing:2px;fill:#1e594d;font-weight:700}.caption{font-size:19px;fill:#526356}</style>
+<text x="32" y="39" class="goal">ENROLLMENTS</text><text x="32" y="113" class="headline">Turn offers</text><text x="32" y="160" class="headline">into opportunity.</text><g fill="none" stroke="#1e594d" stroke-width="4"><rect x="403" y="93" width="68" height="65" rx="8"/><rect x="533" y="93" width="68" height="65" rx="8"/><path d="M450 126H554M544 116L554 126L544 136"/></g>
+<path d="M32 204H618" stroke="#b98127" stroke-width="2"/>
+<text x="32" y="238" class="caption">Promo handoff · historical delivery</text></svg>

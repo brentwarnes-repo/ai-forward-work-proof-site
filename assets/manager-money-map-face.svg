@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 260" role="img" aria-labelledby="title desc">
+<title id="title">REVENUE: Connect work to revenue.</title>
+<desc id="desc">Measurement model · in progress. Strategic contribution; no business lift claimed.</desc>
+<rect width="650" height="260" fill="#f7f0de"/>
+<style>text{font-family:Arial,sans-serif;fill:#1f2a2a}.headline{font-family:Georgia,serif;font-size:44px;letter-spacing:-1.1px}.goal{font-size:17px;letter-spacing:2px;fill:#1e594d;font-weight:700}.caption{font-size:19px;fill:#526356}</style>
+<text x="32" y="39" class="goal">REVENUE</text><text x="32" y="113" class="headline">Connect work</text><text x="32" y="160" class="headline">to revenue.</text><g fill="none" stroke="#1e594d" stroke-width="4"><rect x="401" y="103" width="60" height="53" rx="5"/><path d="M415 117H447M415 131H438M468 130H533" stroke-dasharray="6 7"/><circle cx="569" cy="130" r="34"/></g><text x="569" y="142" text-anchor="middle" font-size="35" fill="#1e594d">$</text>
+<path d="M32 204H618" stroke="#b98127" stroke-width="2"/>
+<text x="32" y="238" class="caption">Measurement model · in progress</text></svg>

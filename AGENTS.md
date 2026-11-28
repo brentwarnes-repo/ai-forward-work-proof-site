@@ -14,7 +14,7 @@ This file is the project's committed home for project-intrinsic agent knowledge:
   puppeteer with `env: { LD_LIBRARY_PATH: '<shimdir>/usr/lib/x86_64-linux-gnu' }`. No root/sudo
   needed. A CSS grid item's default `min-width: auto` can force a grid track wider than its
   container at large mobile font sizes (a "grid blowout"); guard grid children with
-  `min-width: 0` (see `.hero-grid > *` in `index.html`) and check for it with real per-viewport
+  `min-width: 0` (see `.hero-grid > *` in `front-door-2026-10/index.html`) and check for it with real per-viewport
   `scrollWidth` vs `clientWidth` measurement, not visual guesswork.
 
 ## Maintaining this file
