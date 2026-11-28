@@ -10,7 +10,8 @@ Only reviewed public-safe artifacts are copied here from the private canonical p
 
 ## Publication scope
 
-- Employer-facing front door (`index.html`)
+- Employer-facing front door (`index.html`): the public operations card catalog
+- Previous front door, kept at `front-door-2026-10/index.html`
 - Document-to-Record Automation public-safe case study and architecture layer
 - Multi-Course Cart public-safe business case and architecture layer
 

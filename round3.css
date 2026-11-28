@@ -1,0 +1,10 @@
+/* R3 content expansion: preserve the R2 card/drawer geometry. */
+@media(min-width:701px){
+ .enhanced .r3 .catalog-card[data-depth-hidden=true]{visibility:hidden;pointer-events:none}
+ .r3 .card-index{gap:0;margin-top:18px;margin-bottom:16px}
+ .r3 .card-index button,.r3 .card-index button[aria-current=true]{min-height:27px;padding:5px 10px;gap:11px}
+ .r3 .card-index button>span{font-size:11px}
+}
+
+/* Fourteen choices share the same drawer; keep the index within its desktop rail. */
+@media(min-width:701px){.r3 .left-rail{min-height:0;padding-bottom:14px}.r3 .left-rail>h1,.r3 .left-rail>.brass-label,.r3 .brass-controls{flex-shrink:0}.r3 .card-index{justify-content:flex-start;flex-wrap:nowrap;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;flex:0 1 auto}.r3 .card-index button{flex-shrink:0}}
